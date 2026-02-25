@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I am currently a student athlete at St. Lawrence University in Canton, NY, majoring in Statistics & Finance.
+
+I am from Canton, NY and play baseball at SLU ⚾
+
+After I graduate, I want to work at a company or bank doing financial analysis! 💸📈
+
 <!--
 **DavidZuhlsdorf/DavidZuhlsdorf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
